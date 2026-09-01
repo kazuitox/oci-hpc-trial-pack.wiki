@@ -5,7 +5,9 @@ Welcome to the oci-hpc-trial-pack wiki!
 | 種別 | 変更レベル | 概要 | 詳細 | 優先度 | ステータス | ブランチ | 対象バージョン | 作成日 | 完了日 | 備考
 |-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 |不具合修正 | Patch | FSS作成時、DNSエントリ無効設定でResource ManagerのPlanが失敗する | create_fss = true かつ dns_entries = false の場合、DNSレコードは作成されないが、locals.tfで oci_dns_rrset.fss-dns-round-robin[0].domain を参照するため Invalid index が発生する。DNS無効時はFSSマウントターゲットのIPアドレスを参照するよう条件分岐を修正する。 | 中 | 完了 | fix/fss-ip-mount-without-dns | 未定 | 2026/08/24 | 2026/08/24 | |
-|不具合修正 | Patch | Open OndemandのVNCのデスクトップ環境について | 利用するOSに合わせてデフォルト値を適用する | 低 | 対応中 | fix/ood-vnc-desktop-default-by-os | 未定 | 2026/08/24 | - | |
+|不具合修正 | Patch | Open OndemandのVNCのデスクトップ環境について | 利用するOSに合わせてデフォルト値を適用する | 低 | 完了| fix/ood-vnc-desktop-default-by-os | 未定 | 2026/08/24 | - | |
+|機能追加 | Minor | 計算ノードへのスクラッチ追加 | instance type別に指定可能な機能として追加 | 中 | 完了 | feature/per-instance-local-block-volume | 未定 | 2026/09/01 | - | |
+
 
 ### メモ
 #### Major
