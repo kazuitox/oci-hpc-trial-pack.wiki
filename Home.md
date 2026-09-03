@@ -2,6 +2,12 @@ Welcome to the oci-hpc-trial-pack wiki!
 
 # ロードマップ
 
+## 追加したい機能
+- インスタンス名とホスト名の一致
+- 課金タグの工夫
+- ジョブの開始と完了の通知(OCI Notificationの活用)
+
+## 進捗
 | 種別 | 変更レベル | 概要 | 詳細 | 優先度 | ステータス | ブランチ | 対象バージョン | 作成日 | 完了日 | 備考
 |-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 |不具合修正 | Patch | FSS作成時、DNSエントリ無効設定でResource ManagerのPlanが失敗する | create_fss = true かつ dns_entries = false の場合、DNSレコードは作成されないが、locals.tfで oci_dns_rrset.fss-dns-round-robin[0].domain を参照するため Invalid index が発生する。DNS無効時はFSSマウントターゲットのIPアドレスを参照するよう条件分岐を修正する。 | 中 | 完了 | fix/fss-ip-mount-without-dns | v1.1.3 | 2026/08/24 | 2026/08/24 | |
