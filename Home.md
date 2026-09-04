@@ -6,8 +6,10 @@ Welcome to the oci-hpc-trial-pack wiki!
 - インスタンス名とホスト名の一致
 - 課金タグの工夫
 - ジョブの開始と完了の通知(OCI Notificationの活用)
+- 正常性の監視・確認
+- Autoscalingによるインスタンス起動失敗時のInstance PoolやCluster Networkのログ取得
 
-## バグ
+## 既知バグ
 - schema.ymlでFlex Shapeの最大コア数が64コア
 
 ## 進捗
