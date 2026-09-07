@@ -9,6 +9,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 - Autoscalingによるインスタンス起動失敗時のInstance PoolやCluster Networkのログ取得
 
 ## 既知バグ
+- Resource ManagerでDestroyが失敗する(Topicの削除に時間がかかりタイムアウトするため)
 
 ## 進捗
 | 種別 | 変更レベル | 概要 | 詳細 | 優先度 | ステータス | ブランチ | 対象バージョン | 作成日 | 完了日 | 備考
