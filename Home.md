@@ -4,7 +4,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 
 ## 追加したい機能
 - インスタンス名とホスト名の一致
-- 課金タグの工夫
+- 課金タグの工夫(Defined Tagの利用)
 - 正常性の監視・確認
 - Autoscalingによるインスタンス起動失敗時のInstance PoolやCluster Networkのログ取得
 
