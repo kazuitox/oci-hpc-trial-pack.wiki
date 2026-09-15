@@ -8,6 +8,10 @@ Welcome to the oci-hpc-trial-pack wiki!
 - 正常性の監視・確認
 - Autoscalingによるインスタンス起動失敗時のInstance PoolやCluster Networkのログ取得
 
+## 既存機能の修正
+### OpenComposer
+- Standard ShapeでIntel MPI利用時は`-genv I_MPI_COLL_EXTERNAL 0`をつける
+
 ## 既知バグ
 - Resource ManagerでDestroyが失敗する(Topicの削除に時間がかかりタイムアウトするため)
 
