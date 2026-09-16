@@ -9,12 +9,16 @@ Welcome to the oci-hpc-trial-pack wiki!
 - Autoscalingによるインスタンス起動失敗時のInstance PoolやCluster Networkのログ取得
 
 ## 既存機能の修正
+### Autoscaling
+- VMのHyper Threadingの無効
+
 ### OpenComposer
 - Standard ShapeでIntel MPI利用時は`-genv I_MPI_COLL_EXTERNAL 0`をつける
 - Historyに`Start Time`と`End Time`列を入れる
 
 ## 既知バグ
 - Resource ManagerでDestroyが失敗する(Topicの削除に時間がかかりタイムアウトするため)
+- Autoscaling機能の安定化
 
 ## 進捗
 | 種別 | 変更レベル | 概要 | 詳細 | 優先度 | ステータス | ブランチ | 対象バージョン | 作成日 | 完了日 | 備考
