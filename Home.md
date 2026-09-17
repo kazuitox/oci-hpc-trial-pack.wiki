@@ -10,7 +10,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 
 ## 既存機能の修正
 ### Autoscaling
-- VMのHyper Threadingの無効
+- AMD VMのHyper Threadingの無効
 
 ### OpenComposer
 - Standard ShapeでIntel MPI利用時は`-genv I_MPI_COLL_EXTERNAL 0`をつける
@@ -19,6 +19,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 ## 既知バグ
 - Resource ManagerでDestroyが失敗する(Topicの削除に時間がかかりタイムアウトするため)
 - Autoscaling機能の安定化
+- Intel系VMでHyperthreading無効が効かない(Instance Configuration -> Instance Pool経路のバグ)
 
 ## 進捗
 | 種別 | 変更レベル | 概要 | 詳細 | 優先度 | ステータス | ブランチ | 対象バージョン | 作成日 | 完了日 | 備考
