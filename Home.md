@@ -4,7 +4,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 
 ## 追加したい機能
 - 閉域網接続でのデプロイ(プロキシ対応)
-- 正常性の監視・確認
+- 正常性の監視・確認・通知
 - Autoscalingによるインスタンス起動失敗時のInstance PoolやCluster Networkのログ取得
 
 ## 既存機能の修正
@@ -14,7 +14,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 
 ### OpenComposer
 - Standard ShapeでIntel MPI利用時は`-genv I_MPI_COLL_EXTERNAL 0`をつける
-- Historyに`Start Time`と`End Time`列を入れる
+- Historyに`Start Time`と`End Time`と`Elapsed Time`列を入れる
 
 ### Autoscaling
 - Compute Cluster利用時はqueues.confで`cluster_network: false`, `compute_cluster: true`としなくてはいけない
