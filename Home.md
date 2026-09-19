@@ -12,9 +12,13 @@ Welcome to the oci-hpc-trial-pack wiki!
 - Intel VM ShapeのHyperThreadingの無効(Instance Configuration -> Instance Pool経路のバグ)
 - BM ShapeのBIOS設定によるHyperThreadingの無効
 
+### Open OnDemand
+- デフォルトのジョブ投入の仕組みをDisableにし、OpenComposerのみとする
+
 ### OpenComposer
 - Standard ShapeでIntel MPI利用時は`-genv I_MPI_COLL_EXTERNAL 0`をつける
 - Historyに`Start Time`と`End Time`と`Elapsed Time`列を入れる
+
 
 ### Autoscaling
 - Compute Cluster利用時はqueues.confで`cluster_network: false`, `compute_cluster: true`としなくてはいけない
