@@ -3,8 +3,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 # ロードマップ
 
 ## 追加したい機能
-- インスタンス名とホスト名の一致(ホスト名を正とする)
-- 課金タグの工夫(Defined Tagの利用)
+- 閉域網接続でのデプロイ(プロキシ対応)
 - 正常性の監視・確認
 - Autoscalingによるインスタンス起動失敗時のInstance PoolやCluster Networkのログ取得
 
@@ -16,6 +15,9 @@ Welcome to the oci-hpc-trial-pack wiki!
 ### OpenComposer
 - Standard ShapeでIntel MPI利用時は`-genv I_MPI_COLL_EXTERNAL 0`をつける
 - Historyに`Start Time`と`End Time`列を入れる
+
+### Autoscaling
+- Compute Cluster利用時はqueues.confで`cluster_network: false`, `compute_cluster: true`としなくてはいけない
 
 ## 既知バグ
 
