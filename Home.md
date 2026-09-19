@@ -23,6 +23,9 @@ Welcome to the oci-hpc-trial-pack wiki!
 ### Autoscaling
 - Compute Cluster利用時はqueues.confで`cluster_network: false`, `compute_cluster: true`としなくてはいけない
 
+### その他
+- opcのホームディレクトリにslurmパッケージが残る
+
 ## 既知バグ
 
 
