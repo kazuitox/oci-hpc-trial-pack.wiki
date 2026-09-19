@@ -30,7 +30,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 |不具合修正 | Patch | Amazon DCVのインストールが失敗 | Check Sum値の不具合 | 高 | 完了 |  | v1.1.4 | 2026/09/02 | 2026/09/02 | |
 |不具合修正 | Patch | デプロイメニューで計算ノードのコア数上限が64までしか選べない | schema.ymlの構造を修正し、Shape毎で上限値を設定 | 低 | 完了 |  | v1.2.0 | 2026/09/06 | 2026/09/06 | |
 |機能追加 | Minor | Slurmジョブのメール通知機能追加 | OCI Notificationと連携し、ジョブの開始・終了・エラーを通知 | 中 | 完了 |  | v1.2.0 | 2026/09/06 | 2026/09/06 | |
-|機能追加 | Minor | タグを活用したジョブ毎の課金管理 | Cost Analyticsでジョブを実行したOSユーザーでコストを確認できる | 中 | 対応中 | feature/slurm-user-cost-tags | 未定 | -  | - | |
+|機能追加 | Minor | タグを活用したジョブ毎の課金管理 | Cost Analyticsでジョブを実行したOSユーザーでコストを確認できる | 中 | 完了 | feature/slurm-user-cost-tags | 未定 | -  | - | |
 |機能追加 | Minor | ホスト名とインスタンス名の同期 | ホスト名に合わせてインスタンス名を変更 | 中 | 完了 | fix/cluster-network-hostname-sync / fix/compute-cluster-hostname-sync/ fix/instance-pool-hostname-sync | 未定 | -  | - | |
 |機能追加 | Minor | AMD VM ShapeのSMT無効 | Hyper Threadingの無効化ができる | 中 | 完了 | fix/vm-instance-pool-hyperthreading | 未定 | -  | - | |
 |機能追加 | Minor | Autoscalingの安定化 | 一定条件下で発生する計算ノードの削除の対処 | 中 | 対応中 | fix/autoscale-safe-node-removal| 未定 | -  | - | |
