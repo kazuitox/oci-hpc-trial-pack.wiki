@@ -11,6 +11,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 ### Autoscaling
 - Intel VM ShapeのHyperThreadingの無効(Instance Configuration -> Instance Pool経路のバグ)
 - BM ShapeのBIOS設定によるHyperThreadingの無効
+- RDMA I/Fの動作チェックの改善
 
 ### Open OnDemand
 - デフォルトのジョブ投入の仕組みをDisableにし、OpenComposerのみとする
