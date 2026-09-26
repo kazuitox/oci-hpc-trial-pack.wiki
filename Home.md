@@ -46,6 +46,14 @@ Welcome to the oci-hpc-trial-pack wiki!
 |機能追加 | Minor | ホスト名とインスタンス名の同期 | ホスト名に合わせてインスタンス名を変更 | 中 | 完了 | fix/cluster-network-hostname-sync / fix/compute-cluster-hostname-sync/ fix/instance-pool-hostname-sync | v1.3.0 | |
 |機能追加 | Minor | AMD VM ShapeのSMT無効 | Hyper Threadingの無効化ができる | 中 | 完了 | fix/vm-instance-pool-hyperthreading | v1.3.0 | |
 |機能追加 | Minor | Autoscalingの安定化 | 一定条件下で発生する計算ノードの削除の対処 | 中 | 完了 | fix/autoscale-safe-node-removal | v1.3.1 | |
+|修正 | Patch | OODのOCのHistory画面の調整 |`Start Time`と`End Time`と`Elapsed Time`列を入れる  | 低 | 対応中 | opencomposer-history-times | 未定 | |
+|修正 | Patch | OODのOCのMPIプロファイルの修正 | Standard ShapeでIntel MPI利用時は`-genv I_MPI_COLL_EXTERNAL 0`をつける | 低 | 対応中 | opencomposer-intel-mpi | 未定 | |
+|修正 | Patch | OODのダッシュボードの調整 |デフォルトのジョブ投入の仕組みをDisableにし、OpenComposerのみとする  | 低 | 対応中 |  | 未定 | |
+|修正 | Patch | BM ShapeのSMT無効 | インスタンス作成時に無効とする  | 低 | 対応中 |  | 未定 | |
+|修正 | Patch | opcのホームディレクトリにrpmファイルが残る | イメージの入れ替え  | 低 | 対応中 |  | 未定 | |
+|修正 | Patch | queues.confでのCompute Cluster指定 | compute_clusterのみtrueとする  | 低 | 対応中 | fix/compute-cluster-independent-flag | 未定 | |
+
+
 
 
 
