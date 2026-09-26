@@ -8,6 +8,11 @@ Welcome to the oci-hpc-trial-pack wiki!
 - Autoscalingによるインスタンス起動失敗時のInstance PoolやCluster Networkのログ取得
 
 ## 既存機能の修正
+### デプロイ時の挙動
+- 既存のcostタグがあってもFailedしない様にする
+- 既存のDynamic GroupやPolicyがあってもFailedしない様にする
+
+
 ### Autoscaling
 - Intel VM ShapeのHyperThreadingの無効(Instance Configuration -> Instance Pool経路のバグ)
 - BM ShapeのBIOS設定によるHyperThreadingの無効
