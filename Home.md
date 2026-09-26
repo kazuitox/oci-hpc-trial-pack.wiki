@@ -34,27 +34,25 @@ Welcome to the oci-hpc-trial-pack wiki!
 
 
 ## 進捗
-| 種別 | 変更レベル | 概要 | 詳細 | 優先度 | ステータス | ブランチ | 対象バージョン | 備考 |
-|-- | -- | -- | -- | -- | -- | -- | --|　--|
-|不具合修正 | Patch | FSS作成時、DNSエントリ無効設定でResource ManagerのPlanが失敗する | create_fss = true かつ dns_entries = false の場合、DNSレコードは作成されないが、locals.tfで oci_dns_rrset.fss-dns-round-robin[0].domain を参照するため Invalid index が発生する。DNS無効時はFSSマウントターゲットのIPアドレスを参照するよう条件分岐を修正する。 | 中 | 完了 | fix/fss-ip-mount-without-dns | v1.1.3 | |
-|不具合修正 | Patch | Open OndemandのVNCのデスクトップ環境について | 利用するOSに合わせてデフォルト値を適用する | 低 | 完了 | fix/ood-vnc-desktop-default-by-os | v1.1.3 | |
-|機能追加 | Minor | 計算ノードへのスクラッチ追加 | instance type別に指定可能な機能として追加 | 中 | 完了 | feature/per-instance-local-block-volume | v1.1.3 | |
-|不具合修正 | Patch | Amazon DCVのインストールが失敗 | Check Sum値の不具合 | 高 | 完了 | | v1.1.4 | |
-|不具合修正 | Patch | デプロイメニューで計算ノードのコア数上限が64までしか選べない | schema.ymlの構造を修正し、Shape毎で上限値を設定 | 低 | 完了 | | v1.2.0 | |
-|機能追加 | Minor | Slurmジョブのメール通知機能追加 | OCI Notificationと連携し、ジョブの開始・終了・エラーを通知 | 中 | 完了 | | v1.2.0 | |
-|機能追加 | Minor | タグを活用したジョブ毎の課金管理 | Cost Analyticsでジョブを実行したOSユーザーでコストを確認できる | 中 | 完了 | feature/slurm-user-cost-tags | v1.3.0 | |
-|機能追加 | Minor | ホスト名とインスタンス名の同期 | ホスト名に合わせてインスタンス名を変更 | 中 | 完了 | fix/cluster-network-hostname-sync / fix/compute-cluster-hostname-sync/ fix/instance-pool-hostname-sync | v1.3.0 | |
-|機能追加 | Minor | AMD VM ShapeのSMT無効 | Hyper Threadingの無効化ができる | 中 | 完了 | fix/vm-instance-pool-hyperthreading | v1.3.0 | |
-|機能追加 | Minor | Autoscalingの安定化 | 一定条件下で発生する計算ノードの削除の対処 | 中 | 完了 | fix/autoscale-safe-node-removal | v1.3.1 | |
-|修正 | Patch | OODのOCのHistory画面の調整 |`Start Time`と`End Time`と`Elapsed Time`列を入れる  | 低 | 対応中 | opencomposer-history-times | 未定 | |
-|修正 | Patch | OODのOCのMPIプロファイルの修正 | Standard ShapeでIntel MPI利用時は`-genv I_MPI_COLL_EXTERNAL 0`をつける | 低 | 対応中 | opencomposer-intel-mpi | 未定 | |
-|修正 | Patch | OODのダッシュボードの調整 |デフォルトのジョブ投入の仕組みをDisableにし、OpenComposerのみとする  | 低 | 対応中 |  | 未定 | |
-|修正 | Patch | BM ShapeのSMT無効 | インスタンス作成時に無効とする  | 低 | 対応中 |  | 未定 | |
-|修正 | Patch | opcのホームディレクトリにrpmファイルが残る | イメージの入れ替え  | 低 | 対応中 |  | 未定 | |
-|修正 | Patch | queues.confでのCompute Cluster指定 | compute_clusterのみtrueとする  | 低 | 対応中 | fix/compute-cluster-independent-flag | 未定 | |
 
-
-
+種別 | 変更レベル | 概要 | 詳細 | 優先度 | ステータス | ブランチ | 対象バージョン | 備考
+-- | -- | -- | -- | -- | -- | -- | -- | --
+不具合修正 | Patch | FSS作成時、DNSエントリ無効設定でResource ManagerのPlanが失敗する | create_fss = true かつ dns_entries = false の場合、DNSレコードは作成されないが、locals.tf で oci_dns_rrset.fss-dns-round-robin[0].domain を参照するため Invalid index が発生する。DNS無効時はFSSマウントターゲットのIPアドレスを参照するよう条件分岐を修正する。 | 中 | 完了 | fix/fss-ip-mount-without-dns | v1.1.3 |  
+不具合修正 | Patch | Open OnDemandのVNCのデスクトップ環境について | 利用するOSに合わせてデフォルト値を適用する。 | 低 | 完了 | fix/ood-vnc-desktop-default-by-os | v1.1.3 |  
+機能追加 | Minor | 計算ノードへのスクラッチ追加 | instance type別に指定可能な機能として追加。 | 中 | 完了 | feature/per-instance-local-block-volume | v1.1.3 |  
+不具合修正 | Patch | Amazon DCVのインストールが失敗 | Check Sum値の不具合。 | 高 | 完了 |   | v1.1.4 |  
+不具合修正 | Patch | デプロイメニューで計算ノードのコア数上限が64までしか選べない | schema.yml の構造を修正し、Shapeごとに上限値を設定。 | 低 | 完了 |   | v1.2.0 |  
+機能追加 | Minor | Slurmジョブのメール通知機能追加 | OCI Notificationsと連携し、ジョブの開始・終了・エラーを通知。 | 中 | 完了 |   | v1.2.0 |  
+機能追加 | Minor | タグを活用したジョブごとの課金管理 | Cost Analysisで、ジョブを実行したOSユーザー別にコストを確認できる。 | 中 | 完了 | feature/slurm-user-cost-tags | v1.3.0 |  
+機能追加 | Minor | ホスト名とインスタンス名の同期 | ホスト名に合わせてインスタンス名を変更。 | 中 | 完了 | fix/cluster-network-hostname-syncfix/compute-cluster-hostname-syncfix/instance-pool-hostname-sync | v1.3.0 |  
+機能追加 | Minor | AMD VM ShapeのSMT無効 | Hyper-Threadingを無効化できる。 | 中 | 完了 | fix/vm-instance-pool-hyperthreading | v1.3.0 |  
+機能追加 | Minor | Autoscalingの安定化 | 一定条件下で発生する計算ノード削除への対処。 | 中 | 完了 | fix/autoscale-safe-node-removal | v1.3.1 |  
+修正 | Patch | OODのOCのHistory画面の調整 | Start Time、End Time、Elapsed Time 列を追加。 | 低 | 対応中 | opencomposer-history-times | 未定 |  
+修正 | Patch | OODのOCのMPIプロファイルの修正 | Standard ShapeでIntel MPI利用時は -genv I_MPI_COLL_EXTERNAL 0 を付与。 | 低 | 対応中 | opencomposer-intel-mpi | 未定 |  
+修正 | Patch | OODのダッシュボードの調整 | デフォルトのジョブ投入機能を無効化し、OpenComposerのみを利用可能とする。 | 低 | 対応中 |   | 未定 |  
+修正 | Patch | BM ShapeのSMT無効 | インスタンス作成時に無効化する。 | 低 | 対応中 |   | 未定 |  
+修正 | Patch | opc のホームディレクトリにrpmファイルが残る | イメージを入れ替える。 | 低 | 対応中 |   | 未定 |  
+修正 | Patch | queues.conf でのCompute Cluster指定 | compute_cluster のみ true とする。 | 低 | 対応中 | fix/compute-cluster-independent-flag | 未定 |  
 
 
 
