@@ -14,6 +14,8 @@ Welcome to the oci-hpc-trial-pack wiki!
 
 
 ### Autoscaling
+- インスタンス作成失敗時に管理者にメールを送信する
+- インスタンス作成・失敗を繰り返した際、Autoscalingでの作成を強制停止する
 - Intel VM ShapeのHyperThreadingの無効(Instance Configuration -> Instance Pool経路のバグ)
 - BM ShapeのBIOS設定によるHyperThreadingの無効
 - RDMA I/Fの動作チェックの改善
