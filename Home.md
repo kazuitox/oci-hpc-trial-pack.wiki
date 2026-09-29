@@ -36,7 +36,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 - opcのホームディレクトリにslurmパッケージが残る
 
 ## 既知バグ
-
+- BM.Standard.E6.Ax.192利用時にNVMeへのLVM構築で失敗する
 
 ## 進捗
 
