@@ -59,6 +59,10 @@ Welcome to the oci-hpc-trial-pack wiki!
 修正 | Patch | BM ShapeのSMT無効 | インスタンス作成時に無効化する。 | 低 | 対応中 | fix/bm-smt-launch  | 未定 |  
 修正 | Patch | opc のホームディレクトリにrpmファイルが残る | イメージを入れ替える。 | 低 | 対応中 | fix/compute-image-v1.4  | 未定 |  
 修正 | Patch | queues.conf でのCompute Cluster指定 | compute_cluster のみ true とする。 | 低 | 対応中 | fix/compute-cluster-independent-flag | 未定 |  
+機能追加 | Patch | 計算ノード作成時に管理者にメール通知する|  | 高 | 対応中 | feature/autoscaling-failure-notification|  |  
+| | |  |  |  | |  |  
+| | |  |  |  | |  |  
+
 
 
 
