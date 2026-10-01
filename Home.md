@@ -60,7 +60,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 修正 | Patch | opc のホームディレクトリにrpmファイルが残る | イメージを入れ替える。 | 低 | 対応中 | fix/compute-image-v1.4  | 未定 |  
 修正 | Patch | queues.conf でのCompute Cluster指定 | compute_cluster のみ true とする。 | 低 | 対応中 | fix/compute-cluster-independent-flag | 未定 |  
 機能追加 | Patch | 計算ノード作成時に管理者にメール通知する|  | 高 | 対応中 | feature/autoscaling-failure-notification|  |  
-| | |  |  |  | |  |  
+修正|Patch | Ubuntu controller利用時にautoscalingで5ノード以上をデプロイするとAnsible処理が失敗する場合がある|  | 中 | 対応完了 | fix/ubuntu-autoscale-fix-ldap-compute|  |  
 | | |  |  |  | |  |  
 
 
