@@ -61,7 +61,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 修正 | Patch | queues.conf でのCompute Cluster指定 | compute_cluster のみ true とする。 | 低 | 対応中 | fix/compute-cluster-independent-flag | 未定 |  
 機能追加 | Patch | 計算ノード作成時に管理者にメール通知する|  | 高 | 対応中 | feature/autoscaling-failure-notification|  |  
 修正|Patch | Ubuntu controller利用時にautoscalingで5ノード以上をデプロイするとAnsible処理が失敗する場合がある|  | 中 | 対応完了 | fix/ubuntu-autoscale-fix-ldap-compute|  |  
-不具合修正 | Patch | Autoscalingでinstance_keywordの部分一致により、別種類のノード一覧を参照・更新する可能性がある | e5とe5-liteなど接頭辞が重なるinstance_keywordが共存すると、Switch名の部分一致検索が複数行に一致し、作成・削除の失敗やtopology.confの不正な更新につながる可能性がある。標準版・軽量版・ラック対応・到達不能ノード回収の更新処理を共通のAnsibleモジュールに集約し、Switch名を完全一致で照合する。一覧の取得・展開・圧縮に失敗した場合は書き換えず、正常時はロックを保持して原子的に更新する。 | 高 | 完了 | fix/slurm-topology-cluster-env | 未定（Unreleased） | 回帰テストを追加。2026-10-04、Ubuntuの実機環境でhpc-e6とhpc-e6-lightの共存、作成・削除の順序を変えた試験、削除後のinactive一覧の保全を確認。既存のキーワード・命名・設定形式を維持。初版の修正で発生したSLURM_CLUSTERSの空値による作成失敗も、子プロセスの環境から同変数を除外して対処済み。|
+不具合修正 | Patch | Autoscalingでinstance_keywordの部分一致により、別種類のノード一覧を参照・更新する可能性がある | e5とe5-liteなど接頭辞が重なるinstance_keywordが共存すると、Switch名の部分一致検索が複数行に一致し、作成・削除の失敗やtopology.confの不正な更新につながる可能性がある。標準版・軽量版・ラック対応・到達不能ノード回収の更新処理を共通のAnsibleモジュールに集約し、Switch名を完全一致で照合する。一覧の取得・展開・圧縮に失敗した場合は書き換えず、正常時はロックを保持して原子的に更新する。 | 高 | 完了 | fix/autoscaling-exact-keyword| 未定（Unreleased） | 回帰テストを追加。2026-10-04、Ubuntuの実機環境でhpc-e6とhpc-e6-lightの共存、作成・削除の順序を変えた試験、削除後のinactive一覧の保全を確認。既存のキーワード・命名・設定形式を維持。初版の修正で発生したSLURM_CLUSTERSの空値による作成失敗も、子プロセスの環境から同変数を除外して対処済み。|
 
 ### メモ
 #### Major
