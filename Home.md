@@ -21,6 +21,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 
 ### Open OnDemand
 - デフォルトのジョブ投入の仕組みをDisableにし、OpenComposerのみとする
+- 最新のv4.2.5へのアップデート
 
 ### OpenComposer
 - Standard ShapeでIntel MPI利用時は`-genv I_MPI_COLL_EXTERNAL 0`をつける
