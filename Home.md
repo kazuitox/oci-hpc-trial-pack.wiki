@@ -32,7 +32,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 - 他のNFSを利用する場合にもホームディレクトリとしても利用できるようにする
 
 ### その他
-- opcのホームディレクトリにslurmパッケージが残る
+- opcのホームディレクトリにslurmパッケージが残る(fix/ol8-custom-image-v1-4)
 - 計算ノードの時刻がGTMのまま (fix/autoscaling-compute-timezone)
 
 ## 既知バグ
