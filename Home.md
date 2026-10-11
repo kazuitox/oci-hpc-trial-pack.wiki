@@ -10,8 +10,6 @@ Welcome to the oci-hpc-trial-pack wiki!
 ## 既存機能の修正
 ### Resouce Managerデプロイ時の挙動
 
-
-
 ### Autoscaling
 - インスタンス作成失敗時に管理者にメールを送信する
 - インスタンス作成・失敗を繰り返した際、Autoscalingでの作成を強制停止する
@@ -21,7 +19,6 @@ Welcome to the oci-hpc-trial-pack wiki!
 
 ### Open OnDemand
 - デフォルトのジョブ投入の仕組みをDisableにし、OpenComposerのみとする
-- 最新のv4.2.5へのアップデート
 
 ### OpenComposer
 - Standard ShapeでIntel MPI利用時は`-genv I_MPI_COLL_EXTERNAL 0`をつける
@@ -32,14 +29,14 @@ Welcome to the oci-hpc-trial-pack wiki!
 - Compute Cluster利用時はqueues.confで`cluster_network: false`, `compute_cluster: true`としなくてはいけない
 
 ### ストレージ関連
-- 他のNFSを利用する場合にホームディレクトリとしても利用できるようにする
+- 他のNFSを利用する場合にもホームディレクトリとしても利用できるようにする
 
 ### その他
 - opcのホームディレクトリにslurmパッケージが残る
 - 計算ノードの時刻がGTMのまま
 
 ## 既知バグ
-- BM.Standard.E6.Ax.192利用時にNVMeへのLVM構築で失敗する
+
 
 ## 進捗
 
