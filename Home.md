@@ -33,7 +33,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 
 ### その他
 - opcのホームディレクトリにslurmパッケージが残る
-- 計算ノードの時刻がGTMのまま
+- 計算ノードの時刻がGTMのまま (fix/autoscaling-compute-timezone)
 
 ## 既知バグ
 
