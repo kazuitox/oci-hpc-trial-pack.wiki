@@ -18,11 +18,11 @@ Welcome to the oci-hpc-trial-pack wiki!
 - RDMA I/Fの動作チェックの改善
 
 ### Open OnDemand
-- デフォルトのジョブ投入の仕組みをDisableにし、OpenComposerのみとする
+- ファイルのアップロード/ダウンロードの上限調整
+- ディレクトリダウンロード時の容量表示
 
 ### OpenComposer
-- Standard ShapeでIntel MPI利用時は`-genv I_MPI_COLL_EXTERNAL 0`をつける
-- Historyに`Start Time`と`End Time`と`Elapsed Time`列を入れる
+
 
 
 ### Autoscaling
