@@ -20,6 +20,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 ### Open OnDemand
 - ファイルのアップロード/ダウンロードの上限調整
 - ディレクトリダウンロード時の容量表示
+- vncやdcvでもメールを送るようにする
 
 ### OpenComposer
 
