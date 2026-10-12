@@ -5,13 +5,12 @@ Welcome to the oci-hpc-trial-pack wiki!
 ## 追加したい機能
 - 閉域網接続でのデプロイ(プロキシ対応)
 - 正常性の監視・確認・通知
-- Autoscalingによるインスタンス起動失敗時のInstance PoolやCluster Networkのログ取得
 
 ## 既存機能の修正
 ### Resouce Managerデプロイ時の挙動
 
 ### Autoscaling
-- インスタンス作成失敗時に管理者にメールを送信する
+- インスタンス作成失敗時に管理者にメールを送信する(fix/autoscaling-failure-notification-python36)
 - インスタンス作成・失敗を繰り返した際、Autoscalingでの作成を強制停止する
 - Intel VM ShapeのHyperThreadingの無効(Instance Configuration -> Instance Pool経路のバグ)
 - BM ShapeのBIOS設定によるHyperThreadingの無効
