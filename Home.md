@@ -18,9 +18,10 @@ Welcome to the oci-hpc-trial-pack wiki!
 - RDMA I/Fの動作チェックの改善
 
 ### Open OnDemand
-- ファイルのアップロード/ダウンロードの上限調整
+- ファイルのアップロード/ダウンロードの上限調整(10GB->50GB)
 - ディレクトリダウンロード時の容量表示
-- vncやdcvでもメールを送るようにする
+- vncやdcvでもジョブの開始時、失敗時、終了時にメールを送るようにする
+- 
 
 ### OpenComposer
 
@@ -33,8 +34,6 @@ Welcome to the oci-hpc-trial-pack wiki!
 - 他のNFSを利用する場合にもホームディレクトリとしても利用できるようにする
 
 ### その他
-- opcのホームディレクトリにslurmパッケージが残る(fix/ol8-custom-image-v1-4)
-- 計算ノードの時刻がGTMのまま (fix/autoscaling-compute-timezone)
 
 ## 既知バグ
 
