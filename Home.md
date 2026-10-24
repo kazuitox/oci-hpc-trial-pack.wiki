@@ -9,7 +9,6 @@ Welcome to the oci-hpc-trial-pack wiki!
 ### Resouce Managerデプロイ時の挙動
 
 ### Autoscaling
-- インスタンス作成・失敗を繰り返した際、Autoscalingでの作成を強制停止する
 - Intel VM ShapeのHyperThreadingの無効(Instance Configuration -> Instance Pool経路のバグ)
 - BM ShapeのBIOS設定によるHyperThreadingの無効
 - RDMA I/Fの動作チェックの改善
