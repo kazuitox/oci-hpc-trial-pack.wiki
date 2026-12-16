@@ -4,6 +4,7 @@ Welcome to the oci-hpc-trial-pack wiki!
 
 ## 追加したい機能
 - 閉域網接続でのデプロイ(プロキシ対応)
+- 時短作成の仕組み
 
 ## 既存機能の修正
 ### Resouce Managerデプロイ時の挙動
